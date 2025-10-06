@@ -19,3 +19,6 @@ __pycache__/
 **/*.csv
 **/slogan_env/
 **/*.csv
+**/slogan_env*/
+**/*.csv
+.DS_Store
