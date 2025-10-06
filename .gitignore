@@ -1,0 +1,13 @@
+# macOS system files
+.DS_Store
+.Trash/
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

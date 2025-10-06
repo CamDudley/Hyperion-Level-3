@@ -1,0 +1,5 @@
+Partial derivatives are about how a function changes when you change one variable and keep the others fixed. 
+Like, for f(x, y) = x^2 + y^2, the partial derivative with respect to x is ∂f/∂x = 2x, treating y like a constant. 
+
+Ordinary derivatives are for functions with just one variable, like f(x) = x^2 + 2x.
+The big difference is partials only look at one variable at a time in a function with multiple ones, while ordinary derivatives handle both variables.
