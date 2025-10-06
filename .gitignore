@@ -11,3 +11,9 @@ __pycache__/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
+
+# Ignore virtual environments
+**/slogan_env/
+
+# Ignore huge CSV datasets
+**/*.csv
